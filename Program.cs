@@ -71,7 +71,7 @@ namespace MyProgram
             string[] input = Console.ReadLine().Split();
             NandMArray array = new NandMArray(Int32.Parse(input[0]),Int32.Parse(input[1]));
 
-            array.pushN(array.m);
+            array.pushN(array.m); //?
         }
     }
 }
